@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NET-FYO</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="header">
+        <div class="logo-container">
+            <img src="pic/header.png" alt="Logo 1" class="logo-img">
+
+        </div>      
+        <button id="restart-btn">Restart Session</button>
+    </div>
+
+    <h1>NETFYO: Networking Session - 2025 Batch Inauguration</h1>
+
+    <div id="bingo-section">
+        <div id="bingo-grid"></div>
+        <button id="end-session-btn">End Session</button>
+    </div>
+
+    <div id="overlay" class="overlay"></div>
+
+    <div id="popup">
+        <video id="video" autoplay playsinline></video>
+        <canvas id="canvas"></canvas>
+        <input type="text" id="name-input" placeholder="Enter your name">
+        <input type="text" id="designation-input" placeholder="Enter description">
+        <button id="capture-btn">Capture Selfie</button>
+        <button id="retake-btn">Retake</button>
+        <button id="cancel-btn">Cancel</button>
+        <button id="confirm-btn">Confirm</button>
+    </div>
+
+    <div id="restart-popup" class="restart-popup">
+        <p>Are you sure you want to restart the session? This will clear all progress.</p>
+        <button id="confirm-restart-btn">Confirm Restart</button>
+        <button id="cancel-restart-btn">Cancel</button>
+    </div>
+
+    <div id="collage-section">
+        <h2>Your MCET New Batch Inauguration - Networking Collage is Ready!</h2>
+        <canvas id="collage-canvas"></canvas>
+        <button id="download-btn">Download Collage</button>
+    </div>
+
+    <footer>
+        Made with <span class="heart">❤️</span> by GRAFYO designers
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
